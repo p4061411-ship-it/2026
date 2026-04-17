@@ -5,16 +5,15 @@ import { getAuth, signInAnonymously, onAuthStateChanged, signInWithCustomToken }
 import { getFirestore, collection, onSnapshot, doc, setDoc, updateDoc, deleteDoc } from 'firebase/firestore';
 
 // --- Firebase 환경 설정 ---
-const firebaseConfig = typeof __firebase_config !== 'undefined' 
-  ? JSON.parse(__firebase_config) 
-  : {
-      apiKey: "YOUR_API_KEY", // 실제 배포 시 본인의 키로 교체 필요
-      authDomain: "YOUR_PROJECT.firebaseapp.com",
-      projectId: "YOUR_PROJECT",
-      storageBucket: "YOUR_PROJECT.appspot.com",
-      messagingSenderId: "YOUR_ID",
-      appId: "YOUR_APP_ID"
-    };
+const firebaseConfig = {
+  apiKey: "AIzaSyB7xps8ywi6rwJa6do61IQFAk4zzjA3UcI",
+  authDomain: "project-5770696357559289208.firebaseapp.com",
+  projectId: "project-5770696357559289208",
+  storageBucket: "project-5770696357559289208.firebasestorage.app",
+  messagingSenderId: "685655019102",
+  appId: "1:685655019102:web:306c32ded7479ab795eecf",
+  measurementId: "G-9EE2HJHQWP"
+};
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
